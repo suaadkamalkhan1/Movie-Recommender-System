@@ -1,0 +1,246 @@
+{
+  "discovery": {
+    "mode": "full_kaggle",
+    "has_movielens": true,
+    "has_metadata": true,
+    "has_credits": true,
+    "has_keywords": true,
+    "has_links": true,
+    "has_ratings": true,
+    "missing_kaggle_files": [],
+    "files": {
+      "movielens_movies": {
+        "filename": "movies.csv",
+        "exists": true,
+        "path": "movies.csv",
+        "size_bytes": 494431,
+        "size_mb": 0.472,
+        "fingerprint": "5a5f32dd9bb3797b8e728a1b98958789d2b13f294a69fdfbc5727f8a9611aa07"
+      },
+      "tmdb_credits": {
+        "filename": "credits.csv",
+        "exists": true,
+        "path": "credits.csv",
+        "size_bytes": 189917659,
+        "size_mb": 181.12,
+        "fingerprint": "b968359c8e77aebcb7329608378b3b11cc1834726e157aae934bc89f291458ec"
+      },
+      "tmdb_metadata": {
+        "filename": "movies_metadata.csv",
+        "exists": true,
+        "path": "data/raw/movies_metadata.csv",
+        "size_bytes": 34445126,
+        "size_mb": 32.849,
+        "fingerprint": "37ec322786b136a24604564e55160be75f8937546f11cb1a990076971fa895fd"
+      },
+      "tmdb_keywords": {
+        "filename": "keywords.csv",
+        "exists": true,
+        "path": "data/raw/keywords.csv",
+        "size_bytes": 6231943,
+        "size_mb": 5.943,
+        "fingerprint": "428ef94a80255986ad71fd347855702e772ee776841f1e8923a618aa2d87a668"
+      },
+      "links_small": {
+        "filename": "links_small.csv",
+        "exists": true,
+        "path": "data/raw/links_small.csv",
+        "size_bytes": 183372,
+        "size_mb": 0.175,
+        "fingerprint": "772cb400f68f03cc61b112a544601d25571b168788dab7dc96f462d93059c49f"
+      },
+      "links_full": {
+        "filename": "links.csv",
+        "exists": true,
+        "path": "data/raw/links.csv",
+        "size_bytes": 989107,
+        "size_mb": 0.943,
+        "fingerprint": "bd8562d4b10d04d080e16caaf8027cd07e47b5da6920128d39e31cd1dd8ffc5e"
+      },
+      "ratings_small": {
+        "filename": "ratings_small.csv",
+        "exists": true,
+        "path": "data/raw/ratings_small.csv",
+        "size_bytes": 2438266,
+        "size_mb": 2.325,
+        "fingerprint": "821795331fd974bbe7a8416f2a7eec2b548a485dedb47a073580b0a9a8a0a8d2"
+      },
+      "ratings_full": {
+        "filename": "ratings.csv",
+        "exists": false,
+        "path": null,
+        "size_bytes": 0,
+        "size_mb": 0.0,
+        "fingerprint": null
+      }
+    }
+  },
+  "validations": {
+    "movies_csv": {
+      "valid": true,
+      "rows": 9742,
+      "cols": 3,
+      "columns": [
+        "movieId",
+        "title",
+        "genres"
+      ],
+      "null_counts": {
+        "movieId": 0,
+        "title": 0,
+        "genres": 0
+      },
+      "unique_movie_ids": 9742,
+      "duplicate_movie_ids": 0,
+      "unique_titles": 9737,
+      "duplicate_titles": 5,
+      "no_genres_listed_count": 34,
+      "memory_mb": 0.653
+    },
+    "credits_csv": {
+      "valid": true,
+      "rows": 45476,
+      "cols": 3,
+      "columns": [
+        "cast",
+        "crew",
+        "id"
+      ],
+      "invalid_non_numeric_ids": 0,
+      "unique_tmdb_ids": 45432,
+      "null_counts": {
+        "cast": 0,
+        "crew": 0,
+        "id": 0
+      },
+      "duplicate_id_extra_rows": 44,
+      "empty_cast_rows": 2418,
+      "empty_crew_rows": 771,
+      "memory_mb": 181.802
+    },
+    "tmdb_metadata": {
+      "rows": 45466,
+      "cols": 24,
+      "null_counts": {
+        "adult": 0,
+        "belongs_to_collection": 40972,
+        "budget": 0,
+        "genres": 0,
+        "homepage": 37684,
+        "id": 0,
+        "imdb_id": 17,
+        "original_language": 11,
+        "original_title": 0,
+        "overview": 954,
+        "popularity": 5,
+        "poster_path": 386,
+        "production_companies": 3,
+        "production_countries": 3,
+        "release_date": 87,
+        "revenue": 6,
+        "runtime": 263,
+        "spoken_languages": 6,
+        "status": 87,
+        "tagline": 25054,
+        "title": 6,
+        "video": 6,
+        "vote_average": 6,
+        "vote_count": 6
+      },
+      "columns": [
+        "adult",
+        "belongs_to_collection",
+        "budget",
+        "genres",
+        "homepage",
+        "id",
+        "imdb_id",
+        "original_language",
+        "original_title",
+        "overview",
+        "popularity",
+        "poster_path",
+        "production_companies",
+        "production_countries",
+        "release_date",
+        "revenue",
+        "runtime",
+        "spoken_languages",
+        "status",
+        "tagline",
+        "title",
+        "video",
+        "vote_average",
+        "vote_count"
+      ],
+      "valid": true
+    },
+    "tmdb_keywords": {
+      "rows": 46419,
+      "cols": 2,
+      "null_counts": {
+        "id": 0,
+        "keywords": 0
+      },
+      "columns": [
+        "id",
+        "keywords"
+      ],
+      "valid": true
+    },
+    "links_full": {
+      "rows": 45843,
+      "cols": 3,
+      "null_counts": {
+        "movieId": 0,
+        "imdbId": 0,
+        "tmdbId": 219
+      },
+      "columns": [
+        "movieId",
+        "imdbId",
+        "tmdbId"
+      ],
+      "valid": true
+    },
+    "links_small": {
+      "rows": 9125,
+      "cols": 3,
+      "null_counts": {
+        "movieId": 0,
+        "imdbId": 0,
+        "tmdbId": 13
+      },
+      "columns": [
+        "movieId",
+        "imdbId",
+        "tmdbId"
+      ],
+      "valid": true
+    },
+    "ratings_small": {
+      "rows": 100004,
+      "cols": 4,
+      "null_counts": {
+        "userId": 0,
+        "movieId": 0,
+        "rating": 0,
+        "timestamp": 0
+      },
+      "columns": [
+        "userId",
+        "movieId",
+        "rating",
+        "timestamp"
+      ],
+      "valid": true
+    }
+  },
+  "id_compatibility_check": {
+    "movielens_unique_ids": 9742,
+    "tmdb_unique_ids": 45432,
+    "coincidental_integer_overlap": 2796,
+    "safe_to_join_directly": false,
+    "reason": "movies.csv uses MovieLens movieId while credits.csv uses TMDB id. For example, movieId=2 is 'Jumanji (1995)' whereas TMDB id=2 is 'Ariel', and movieId=11 is 'American President, The (1995)' whereas TMDB id=11 is 'Star Wars'. A verified links.csv / links_small.csv mapping file is required before joining."
+  }
+}

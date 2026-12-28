@@ -1,0 +1,48 @@
+{
+  "movie_recommender": "TF-IDF + Cosine (Weighted Content)",
+  "model_key": "tfidf_weighted",
+  "artifact_path": "artifacts/models/tfidf_weighted.joblib",
+  "personalization": {
+    "model": "hybrid",
+    "params": {
+      "alpha": 0.65,
+      "cf": "item_cf",
+      "cf_params": {},
+      "content": "tfidf",
+      "content_params": {
+        "features": "rich",
+        "genre_weight": 2,
+        "vocab": 10000,
+        "ngram": 2
+      }
+    },
+    "validation_ndcg@10": 0.11710965,
+    "artifact_path": "artifacts/models/profile_hybrid.joblib",
+    "selection": "Highest validation NDCG@10. Refit on train + validation."
+  },
+  "validation_scores": {
+    "catalog_baseline": 0.07813,
+    "bow_genres": 0.36967,
+    "tfidf_genres": 0.372485,
+    "bow_weighted": 0.594405,
+    "tfidf_weighted": 0.718925,
+    "tfidf_knn_weighted": 0.718925,
+    "tfidf_lsa_weighted": 0.514845
+  },
+  "vectorizer_path": "artifacts/vectorizers/tfidf_vectorizer_selected.joblib",
+  "feature_mode": "weighted_title_genres_decade",
+  "hyperparameters": {
+    "max_features": 5000,
+    "min_df": 1,
+    "max_df": 0.9,
+    "ngram_range": [
+      1,
+      1
+    ],
+    "sublinear_tf": true,
+    "stop_words": null,
+    "vocab_size": 5000,
+    "nnz": 59699
+  },
+  "tfidf_knn_top10_overlap": 0.925
+}

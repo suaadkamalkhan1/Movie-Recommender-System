@@ -1,0 +1,1 @@
+"""CineMatch FastAPI REST backend."""

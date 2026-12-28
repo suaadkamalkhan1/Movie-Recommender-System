@@ -1,0 +1,39 @@
+{
+  "run_id": "20261223_195729_19d54f",
+  "timestamp_utc": "2026-12-23T19:57:29.149123+00:00",
+  "experiment_name": "cinematch_v2_benchmark",
+  "model_name": "catalog_baseline_metadata_recency",
+  "dataset_name": "movies.csv (9,742 MovieLens)",
+  "dataset_fingerprint": "e63e668ab53a9590",
+  "git_commit": "3a65c85",
+  "seed": 42,
+  "duration_sec": 0.003,
+  "params": {
+    "mode": "auto",
+    "min_votes_quantile": 0.75,
+    "effective_mode": "metadata_recency_baseline"
+  },
+  "metrics": {
+    "franchise_precision@5": 0.0024,
+    "franchise_precision@10": 0.0012,
+    "franchise_recall@5": 0.0039,
+    "franchise_recall@10": 0.0039,
+    "franchise_ndcg@5": 0.0055,
+    "franchise_ndcg@10": 0.0055,
+    "franchise_hit_rate@5": 0.0118,
+    "franchise_hit_rate@10": 0.0118,
+    "franchise_mrr@10": 0.0118,
+    "genre_jaccard_align@10": 0.1419,
+    "decade_align@10": 0.192,
+    "catalog_coverage@10": 0.0011,
+    "intra_list_diversity@10": 0.6314,
+    "latency_mean_ms": 0.05,
+    "latency_p95_ms": 0.06,
+    "fit_time_sec": 0.003,
+    "matrix_memory_mb": 0.0372
+  },
+  "artifacts": [
+    "artifacts/models/catalog_baseline.joblib"
+  ],
+  "notes": "Fallback Baseline"
+}

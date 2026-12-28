@@ -1,0 +1,40 @@
+{
+  "run_id": "20261223_195744_1b4694",
+  "timestamp_utc": "2026-12-23T19:57:44.377749+00:00",
+  "experiment_name": "cinematch_v2_benchmark",
+  "model_name": "credits_bow_cosine_weighted_cast_director_crew",
+  "dataset_name": "credits.csv (45,432 TMDB)",
+  "dataset_fingerprint": "329adf9b3e9498bf",
+  "git_commit": "3a65c85",
+  "seed": 42,
+  "duration_sec": 1.0008,
+  "params": {
+    "max_features": 25000,
+    "min_df": 2,
+    "max_df": 0.85,
+    "ngram_range": [
+      1,
+      1
+    ],
+    "stop_words": null,
+    "binary": false,
+    "vocab_size": 25000,
+    "nnz": 224046
+  },
+  "metrics": {
+    "dir_precision@10": 0.648,
+    "dir_recall@10": 0.7953,
+    "dir_hit_rate@10": 1.0,
+    "dir_ndcg@10": 0.9208,
+    "dir_mrr@10": 0.9305,
+    "catalog_coverage@10": 0.0593,
+    "latency_mean_ms": 4.531,
+    "latency_p95_ms": 6.052,
+    "fit_time_sec": 1.0008,
+    "matrix_memory_mb": 1.8826
+  },
+  "artifacts": [
+    "artifacts/models/bow_cosine_credits.joblib"
+  ],
+  "notes": "Includes director tokens (direct collaboration index)"
+}

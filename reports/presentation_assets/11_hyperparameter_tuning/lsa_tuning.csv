@@ -1,0 +1,5 @@
+n_components,explained_variance_ratio_sum,balanced_selection_score,franchise_precision@5,franchise_precision@10,franchise_recall@5,franchise_recall@10,franchise_ndcg@5,franchise_ndcg@10,franchise_hit_rate@5,franchise_hit_rate@10,franchise_mrr@10,genre_jaccard_align@10,decade_align@10,catalog_coverage@10,intra_list_diversity@10,latency_mean_ms,latency_p95_ms,fit_time_sec,matrix_memory_mb
+32,0.3461,0.4955,0.1337,0.0855,0.1322,0.1672,0.1865,0.1857,0.407,0.4477,0.3314,0.9049,0.8126,0.3773,0.1216,0.106,0.141,0.1412,1.1892
+64,0.3962,0.4951,0.1616,0.1105,0.1607,0.2163,0.2147,0.2221,0.4535,0.5233,0.3584,0.868,0.7506,0.3652,0.1761,0.126,0.164,0.1987,2.3784
+100,0.4318,0.4999,0.1977,0.143,0.1786,0.251,0.245,0.2553,0.4826,0.5756,0.391,0.8451,0.7064,0.359,0.2069,0.164,0.189,0.2823,3.7163
+150,0.4692,0.5148,0.2349,0.1715,0.2122,0.3131,0.2846,0.3033,0.5174,0.6047,0.427,0.8235,0.6732,0.3505,0.2351,0.233,0.328,0.4182,5.5744

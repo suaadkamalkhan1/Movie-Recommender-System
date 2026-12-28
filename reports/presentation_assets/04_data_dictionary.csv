@@ -1,0 +1,36 @@
+attribute_name,data_type,original_source,attribute_description,example_value,used_in_model,reason_for_selection_or_rejection
+movieId,int64,movies.csv (MovieLens),Unique MovieLens identifier for each movie,1,Identifier only (NOT a feature),Primary key used for indexing and deduplication; numeric IDs carry no semantic meaning.
+title,string,movies.csv (MovieLens),Original movie title with embedded release year,Toy Story (1995),Yes (cleaned & year-split),Decomposed into title_clean (lexical/series cue) and release_year (temporal attribute).
+genres,string,movies.csv (MovieLens),Pipe-separated genre labels assigned to the movie,Adventure|Animation|Children|Comedy|Fantasy,Yes (primary content feature),Strongest categorical signal describing movie theme and tone; (no genres listed) cleaned to empty list.
+release_year,Int64 (derived),Derived from movies.csv title,4-digit theatrical release year parsed via regex,1995,Yes (via decade bucket),"Enables temporal EDA, era filtering, and decade similarity grouping."
+decade,string (derived),Derived from release_year,Decade grouping bucket (e.g. 1990s),1990s,Yes (prefixed decade_ token),Captures broad cinematic era without overfitting to exact single years.
+title_clean,string (derived),Derived from movies.csv title,Title with trailing (YYYY) stripped and leading article normalized,The Matrix,Yes (tokenized TF-IDF/BoW),Improves readability in UI and preserves franchise/series tokens for content retrieval.
+has_duplicate_title,bool (derived),Derived from movies.csv,Flag marking 5 distinct movie pairs sharing identical titles,False,No (UI/data integrity flag),Prevents duplicate-title lookup crashes without dropping distinct movies.
+id / tmdb_id,int64,credits.csv (TMDB / Kaggle),Unique TMDB movie identifier (different namespace from MovieLens movieId),862,Mapping only,Join through links and verify against the IMDb ID before attaching metadata.
+cast,stringified list of dicts,credits.csv (TMDB / Kaggle),"Full cast list with character, gender, billing order, and actor name","[{'name': 'Tom Hanks', 'order': 0}]",Yes (top-5 billed names extracted),Strong collaboration and star-power signal; truncated to top-5 billed actors to reduce minor-role noise.
+crew,stringified list of dicts,credits.csv (TMDB / Kaggle),"Full crew list with department, job title, and member name","[{'job': 'Director', 'name': 'John Lasseter'}]",Yes (Director + key roles extracted),"Captures auteur style and creative team overlap (Director 3x, Writer 2x, Producer/Composer/DP 1x)."
+directors,list[string] (derived),Derived from credits.csv crew,Movie director name(s) filtered where job==Director,['John Lasseter'],Yes (dir_ prefixed token),High-signal creative identity attribute; also used as held-out target in zero-leakage cast->director eval.
+top_cast,list[string] (derived),Derived from credits.csv cast,Top-5 billed actor names sorted by billing order,"['Tom Hanks', 'Tim Allen']",Yes (cast_ prefixed token),Balances actor relevance while limiting dimensionality and noise from unbilled extras.
+cast_count / crew_count,int32 (derived),Derived from credits.csv,Total credited cast and crew sizes,13 / 106,No (EDA & data quality),Useful for spotting sparse/incomplete records and production-scale distributions.
+imdbId / tmdbId,nullable integers,links.csv and links_small.csv,External keys for the same MovieLens item,114709 / 862,Join only,Full bridge expands discovery. Shared non-null small mappings must agree.
+imdb_id,string,movies_metadata.csv,IMDb title identifier,tt0114709,Quality check,Remove tt and compare as an integer before enriching.
+title / original_title,text,movies_metadata.csv,Localized and original title,Toy Story,Credits display,MovieLens provides titles in the main catalog.
+overview,text,movies_metadata.csv,Plot synopsis,Toy Story overview,Rich content,Tokenize plot terms. Leave missing text empty.
+keywords,nested list,keywords.csv,Named themes for TMDB film,toy,Rich content,Repeat each prefixed keyword twice.
+original_language,code,movies_metadata.csv,Original spoken language,en,Ablation and display,Tested a language token. Validation did not improve.
+release_date,date,movies_metadata.csv,Reported release date,1995-10-30,EDA,Use MovieLens decade for catalog matching.
+poster_path,string,movies_metadata.csv,Relative TMDB image reference,JPEG path,Display,May expire. Prefer a verified IMDb identifier.
+budget / revenue,numeric,movies_metadata.csv,Production and box office amounts,zero treated as unknown,EDA,Commercial outcomes can postdate the rating.
+runtime,numeric,movies_metadata.csv,Duration in minutes,81,Display and EDA,Zero duration is uninformative.
+vote_average / vote_count,numeric,movies_metadata.csv,Snapshot audience scores and volume,7.7 / 5415,EDA,Avoid future aggregate information.
+popularity,numeric,movies_metadata.csv,Snapshot popularity index,21.946943,EDA,Use training rating counts as the popularity baseline.
+userId,int64,ratings_small.csv,Anonymous interaction owner,1,Grouping and CF,Indexes sparse rows.
+movieId,int64,ratings_small.csv,MovieLens item,31,Grouping and CF,Discard events outside the serving catalog.
+rating,float32,ratings_small.csv,Stars in half steps from 0.5 to 5,2.5,Training and evaluation,Relevance starts at four stars.
+timestamp,Unix seconds,ratings_small.csv,Time of rating,1260759144,Split only,Simultaneous events stay together.
+mean / size,number / count,discovery_ratings.parquet,Training plus validation average and count,3.86 / 230 for Toy Story,Discovery,Top rated requires at least 20 fitted events.
+genres,nested list,movies_metadata.csv,TMDB genre objects,Animation,Parsed,Keep MovieLens genre vocabulary consistent across the catalog.
+adult / video / status,flags and label,movies_metadata.csv,Catalog and release status flags,Released,Excluded,No reliable relevance interpretation.
+homepage / tagline,strings,movies_metadata.csv,Promotional URL and short slogan,optional text,Excluded,Sparse promotional fields.
+production_companies / production_countries / spoken_languages,nested attributes,movies_metadata.csv,Production and localization metadata,company and location lists,Excluded,Avoid high cardinality and redundant language signals.
+belongs_to_collection,nested object,movies_metadata.csv,Franchise identifier,Toy Story Collection,Excluded,Would provide a direct cue for the series proxy.

@@ -1,0 +1,52 @@
+{
+  "run_id": "20261223_195730_047d4a",
+  "timestamp_utc": "2026-12-23T19:57:30.761379+00:00",
+  "experiment_name": "cinematch_v2_benchmark",
+  "model_name": "tfidf_cosine_genres_only",
+  "dataset_name": "movies.csv (9,742 MovieLens)",
+  "dataset_fingerprint": "e63e668ab53a9590",
+  "git_commit": "3a65c85",
+  "seed": 42,
+  "duration_sec": 0.0362,
+  "params": {
+    "max_features": 100,
+    "min_df": 1,
+    "max_df": 0.9,
+    "ngram_range": [
+      1,
+      1
+    ],
+    "sublinear_tf": true,
+    "stop_words": null,
+    "vocab_size": 19,
+    "nnz": 22050
+  },
+  "metrics": {
+    "franchise_precision@5": 0.0551,
+    "franchise_precision@10": 0.0465,
+    "franchise_recall@5": 0.0644,
+    "franchise_recall@10": 0.0989,
+    "franchise_ndcg@5": 0.0677,
+    "franchise_ndcg@10": 0.08,
+    "franchise_hit_rate@5": 0.2008,
+    "franchise_hit_rate@10": 0.2992,
+    "franchise_mrr@10": 0.1142,
+    "genre_jaccard_align@10": 0.963,
+    "decade_align@10": 0.2312,
+    "catalog_coverage@10": 0.2319,
+    "intra_list_diversity@10": 0.0413,
+    "latency_mean_ms": 0.837,
+    "latency_p95_ms": 1.041,
+    "fit_time_sec": 0.0362,
+    "matrix_memory_mb": 0.2054
+  },
+  "artifacts": [
+    "artifacts/models/tfidf_genres.joblib"
+  ],
+  "notes": "Evaluated",
+  "batch_id": "legacy_20261223",
+  "original_artifacts": [
+    "artifacts/models/tfidf_cosine.joblib"
+  ],
+  "artifact_note": "Corrected logical path. The active file has been retrained. Original metadata preserved under legacy_20261223."
+}

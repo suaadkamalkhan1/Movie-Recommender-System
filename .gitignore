@@ -1,5 +1,42 @@
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
 .venv/
+venv/
 my_venv/
+
+# Secrets & environment
+.env
 *.env
+!.env.example
+
+# Large raw datasets (exceed GitHub 100 MB limit)
+credits.csv
+data/raw/*.csv
+data/raw/*.zip
+data/interim/*.parquet
+data/interim/*.csv
+data/processed/*.parquet
+data/processed/*.csv
+
+# Generated large model artifacts
+artifacts/models/*.joblib
+artifacts/models/*.pkl
+artifacts/vectorizers/*.joblib
+artifacts/indexes/*.joblib
+artifacts/indexes/*.npz
+
+# Experiment tracking local DBs
+mlruns/
+mlartifacts/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+data/processed/manifest.json

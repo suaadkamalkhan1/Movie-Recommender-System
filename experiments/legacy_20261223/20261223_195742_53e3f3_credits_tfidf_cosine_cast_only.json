@@ -1,0 +1,40 @@
+{
+  "run_id": "20261223_195742_53e3f3",
+  "timestamp_utc": "2026-12-23T19:57:42.512472+00:00",
+  "experiment_name": "cinematch_v2_benchmark",
+  "model_name": "credits_tfidf_cosine_cast_only",
+  "dataset_name": "credits.csv (45,432 TMDB)",
+  "dataset_fingerprint": "329adf9b3e9498bf",
+  "git_commit": "3a65c85",
+  "seed": 42,
+  "duration_sec": 0.4224,
+  "params": {
+    "max_features": 25000,
+    "min_df": 2,
+    "max_df": 0.85,
+    "ngram_range": [
+      1,
+      1
+    ],
+    "sublinear_tf": true,
+    "stop_words": null,
+    "vocab_size": 25000,
+    "nnz": 153089
+  },
+  "metrics": {
+    "dir_precision@10": 0.0607,
+    "dir_recall@10": 0.0828,
+    "dir_hit_rate@10": 0.31,
+    "dir_ndcg@10": 0.1045,
+    "dir_mrr@10": 0.1904,
+    "catalog_coverage@10": 0.0545,
+    "latency_mean_ms": 3.677,
+    "latency_p95_ms": 4.24,
+    "fit_time_sec": 0.4224,
+    "matrix_memory_mb": 1.3413
+  },
+  "artifacts": [
+    "artifacts/models/tfidf_cosine_credits.joblib"
+  ],
+  "notes": "STRICT cross-field: director NOT in input vector"
+}

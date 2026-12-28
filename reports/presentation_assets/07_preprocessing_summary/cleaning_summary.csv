@@ -1,0 +1,17 @@
+dataset,issue,affected_records,technique,reason,remaining_records
+movies.csv,Invalid or missing movieId values,0,Coerce to numeric; drop unparseable IDs; cast to int64,movieId is the primary identifier and must be a valid integer.,9742
+movies.csv,Duplicate movieId primary keys,0,Drop duplicate movieId rows keeping first occurrence,Primary keys must uniquely identify each catalog item.,9742
+movies.csv,Duplicate movie titles across distinct movieIds,10,"Flag 5 duplicate title groups; index models by movieId, never raw title","Fixes original main.py crash where duplicate titles returned a Series instead of an integer index, without discarding valid catalog entries.",9742
+movies.csv,Release year embedded in title (some missing),12,Regex extract (YYYY) into nullable Int64 release_year & decade bucket; clean leading articles,"Enables temporal EDA, era filtering, decade features, and cleaner UI display titles.",9742
+movies.csv,Placeholder genre label '(no genres listed)',34,Convert placeholder to empty genre list; flag has_genres=False instead of dropping,Prevents fake genre category from polluting similarity vectors and UI genre dropdowns.,9742
+credits.csv,Invalid non-numeric TMDB id values,0,Coerce to numeric; drop invalid rows; cast to int64,TMDB id is the foreign/primary key required for entity integrity.,45476
+credits.csv,Duplicate TMDB id records,44,Sort by total cast+crew payload completeness descending; keep richest record per tmdb_id,Prevents many-to-many join duplication and preserves the most complete credits record.,45432
+credits.csv,Empty cast payloads ('[]'),2414,Safe ast.literal_eval parsing; represent as empty list and flag has_cast=False,Retains records with crew/director information while allowing models to handle missing cast safely.,45432
+credits.csv,Records missing a credited Director,887,Safe crew job filtering ('Director'); empty list when missing; flag has_director=False,Avoids fabricating directors while enabling clean director-based filtering and evaluation.,45432
+movies_metadata.csv,"Malformed non-numeric TMDB id rows (e.g., date strings)",3,Coerce to numeric; drop invalid rows; cast to int64,Prevents join errors caused by shifted CSV rows in The Movies Dataset.,45463
+movies_metadata.csv,Duplicate TMDB id rows,30,Drop duplicate tmdb_id keeping first record,Guarantees 1-to-1 joins with credits and keywords.,45433
+movies_metadata.csv,Zero budget representing unknown values,36553,Replace 0 with NaN,Prevents unknown financials from distorting summary statistics and correlations.,45433
+movies_metadata.csv,Zero revenue representing unknown values,38032,Replace 0 with NaN,Prevents unknown financials from distorting summary statistics and correlations.,45433
+keywords.csv,Invalid or duplicate TMDB keys,987,Keep first valid row per id,Avoid multiplying titles,45432
+links.csv,Catalog titles without verified match,217,MovieLens link and matching IMDb when metadata present,Keep unmatched movies without unverified enrichment,9525
+ratings_small.csv,"Outside cohort or catalog, invalid or repeated",2761,"All users, first valid rating per pair",Match the serving catalog and avoid repeat observations,97243

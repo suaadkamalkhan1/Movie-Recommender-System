@@ -1,0 +1,1177 @@
+[
+  {
+    "query_movieId": 1,
+    "query_title": "Toy Story (1995)",
+    "query_genres": [
+      "Adventure",
+      "Animation",
+      "Children",
+      "Comedy",
+      "Fantasy"
+    ],
+    "tfidf_weighted_top5": [
+      {
+        "movieId": 3114,
+        "display_title": "Toy Story 2 (1999)",
+        "genres": [
+          "Adventure",
+          "Animation",
+          "Children",
+          "Comedy",
+          "Fantasy"
+        ],
+        "cosine_similarity": 0.9559,
+        "shared_terms": [
+          "toy",
+          "genre_animation",
+          "genre_children",
+          "genre_fantasy"
+        ]
+      },
+      {
+        "movieId": 78499,
+        "display_title": "Toy Story 3 (2010)",
+        "genres": [
+          "Adventure",
+          "Animation",
+          "Children",
+          "Comedy",
+          "Fantasy",
+          "IMAX"
+        ],
+        "cosine_similarity": 0.8206,
+        "shared_terms": [
+          "toy",
+          "genre_animation",
+          "genre_children",
+          "genre_fantasy"
+        ]
+      },
+      {
+        "movieId": 2294,
+        "display_title": "Antz (1998)",
+        "genres": [
+          "Adventure",
+          "Animation",
+          "Children",
+          "Comedy",
+          "Fantasy"
+        ],
+        "cosine_similarity": 0.7775,
+        "shared_terms": [
+          "genre_animation",
+          "genre_children",
+          "genre_fantasy",
+          "genre_adventure"
+        ]
+      },
+      {
+        "movieId": 166461,
+        "display_title": "Moana (2016)",
+        "genres": [
+          "Adventure",
+          "Animation",
+          "Children",
+          "Comedy",
+          "Fantasy"
+        ],
+        "cosine_similarity": 0.7457,
+        "shared_terms": [
+          "genre_animation",
+          "genre_children",
+          "genre_fantasy",
+          "genre_adventure"
+        ]
+      },
+      {
+        "movieId": 558,
+        "display_title": "The Pagemaster (1994)",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Animation",
+          "Children",
+          "Fantasy"
+        ],
+        "cosine_similarity": 0.6933,
+        "shared_terms": [
+          "genre_animation",
+          "genre_children",
+          "genre_fantasy",
+          "genre_adventure"
+        ]
+      }
+    ],
+    "tfidf_genres_only_top5": [
+      {
+        "movieId": 103755,
+        "display_title": "Turbo (2013)",
+        "genres": [
+          "Adventure",
+          "Animation",
+          "Children",
+          "Comedy",
+          "Fantasy"
+        ],
+        "cosine_similarity": 1.0
+      },
+      {
+        "movieId": 91355,
+        "display_title": "Asterix and the Vikings (Ast\u00e9rix et les Vikings) (2006)",
+        "genres": [
+          "Adventure",
+          "Animation",
+          "Children",
+          "Comedy",
+          "Fantasy"
+        ],
+        "cosine_similarity": 1.0
+      },
+      {
+        "movieId": 3754,
+        "display_title": "The Adventures of Rocky and Bullwinkle (2000)",
+        "genres": [
+          "Adventure",
+          "Animation",
+          "Children",
+          "Comedy",
+          "Fantasy"
+        ],
+        "cosine_similarity": 1.0
+      },
+      {
+        "movieId": 136016,
+        "display_title": "The Good Dinosaur (2015)",
+        "genres": [
+          "Adventure",
+          "Animation",
+          "Children",
+          "Comedy",
+          "Fantasy"
+        ],
+        "cosine_similarity": 1.0
+      },
+      {
+        "movieId": 45074,
+        "display_title": "The Wild (2006)",
+        "genres": [
+          "Adventure",
+          "Animation",
+          "Children",
+          "Comedy",
+          "Fantasy"
+        ],
+        "cosine_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "query_movieId": 2571,
+    "query_title": "The Matrix (1999)",
+    "query_genres": [
+      "Action",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "tfidf_weighted_top5": [
+      {
+        "movieId": 6934,
+        "display_title": "The Matrix Revolutions (2003)",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Sci-Fi",
+          "Thriller",
+          "IMAX"
+        ],
+        "cosine_similarity": 0.7537,
+        "shared_terms": [
+          "matrix",
+          "genre_scifi",
+          "genre_action",
+          "genre_thriller"
+        ]
+      },
+      {
+        "movieId": 6365,
+        "display_title": "The Matrix Reloaded (2003)",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Sci-Fi",
+          "Thriller",
+          "IMAX"
+        ],
+        "cosine_similarity": 0.7537,
+        "shared_terms": [
+          "matrix",
+          "genre_scifi",
+          "genre_action",
+          "genre_thriller"
+        ]
+      },
+      {
+        "movieId": 338,
+        "display_title": "Virtuosity (1995)",
+        "genres": [
+          "Action",
+          "Sci-Fi",
+          "Thriller"
+        ],
+        "cosine_similarity": 0.6971,
+        "shared_terms": [
+          "genre_scifi",
+          "genre_action",
+          "genre_thriller",
+          "decade_1990s"
+        ]
+      },
+      {
+        "movieId": 76,
+        "display_title": "Screamers (1995)",
+        "genres": [
+          "Action",
+          "Sci-Fi",
+          "Thriller"
+        ],
+        "cosine_similarity": 0.6971,
+        "shared_terms": [
+          "genre_scifi",
+          "genre_action",
+          "genre_thriller",
+          "decade_1990s"
+        ]
+      },
+      {
+        "movieId": 379,
+        "display_title": "Timecop (1994)",
+        "genres": [
+          "Action",
+          "Sci-Fi",
+          "Thriller"
+        ],
+        "cosine_similarity": 0.6971,
+        "shared_terms": [
+          "genre_scifi",
+          "genre_action",
+          "genre_thriller",
+          "decade_1990s"
+        ]
+      }
+    ],
+    "tfidf_genres_only_top5": [
+      {
+        "movieId": 76,
+        "display_title": "Screamers (1995)",
+        "genres": [
+          "Action",
+          "Sci-Fi",
+          "Thriller"
+        ],
+        "cosine_similarity": 1.0
+      },
+      {
+        "movieId": 172,
+        "display_title": "Johnny Mnemonic (1995)",
+        "genres": [
+          "Action",
+          "Sci-Fi",
+          "Thriller"
+        ],
+        "cosine_similarity": 1.0
+      },
+      {
+        "movieId": 5181,
+        "display_title": "Hangar 18 (1980)",
+        "genres": [
+          "Action",
+          "Sci-Fi",
+          "Thriller"
+        ],
+        "cosine_similarity": 1.0
+      },
+      {
+        "movieId": 338,
+        "display_title": "Virtuosity (1995)",
+        "genres": [
+          "Action",
+          "Sci-Fi",
+          "Thriller"
+        ],
+        "cosine_similarity": 1.0
+      },
+      {
+        "movieId": 49278,
+        "display_title": "D\u00e9j\u00e0 Vu (Deja Vu) (2006)",
+        "genres": [
+          "Action",
+          "Sci-Fi",
+          "Thriller"
+        ],
+        "cosine_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "query_movieId": 79132,
+    "query_title": "Inception (2010)",
+    "query_genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Mystery",
+      "Sci-Fi",
+      "Thriller",
+      "IMAX"
+    ],
+    "tfidf_weighted_top5": [
+      {
+        "movieId": 60684,
+        "display_title": "Watchmen (2009)",
+        "genres": [
+          "Action",
+          "Drama",
+          "Mystery",
+          "Sci-Fi",
+          "Thriller",
+          "IMAX"
+        ],
+        "cosine_similarity": 0.6526,
+        "shared_terms": [
+          "genre_imax",
+          "genre_mystery",
+          "genre_scifi",
+          "genre_action"
+        ]
+      },
+      {
+        "movieId": 89470,
+        "display_title": "Contagion (2011)",
+        "genres": [
+          "Sci-Fi",
+          "Thriller",
+          "IMAX"
+        ],
+        "cosine_similarity": 0.6422,
+        "shared_terms": [
+          "genre_imax",
+          "genre_scifi",
+          "genre_thriller",
+          "decade_2010s"
+        ]
+      },
+      {
+        "movieId": 120637,
+        "display_title": "Blackhat (2015)",
+        "genres": [
+          "Action",
+          "Crime",
+          "Drama",
+          "Mystery",
+          "Thriller"
+        ],
+        "cosine_similarity": 0.6255,
+        "shared_terms": [
+          "genre_mystery",
+          "genre_crime",
+          "genre_action",
+          "genre_thriller"
+        ]
+      },
+      {
+        "movieId": 110730,
+        "display_title": "Transcendence (2014)",
+        "genres": [
+          "Drama",
+          "Sci-Fi",
+          "IMAX"
+        ],
+        "cosine_similarity": 0.616,
+        "shared_terms": [
+          "genre_imax",
+          "genre_scifi",
+          "genre_drama",
+          "decade_2010s"
+        ]
+      },
+      {
+        "movieId": 114935,
+        "display_title": "Predestination (2014)",
+        "genres": [
+          "Action",
+          "Mystery",
+          "Sci-Fi",
+          "Thriller"
+        ],
+        "cosine_similarity": 0.6114,
+        "shared_terms": [
+          "genre_mystery",
+          "genre_scifi",
+          "genre_action",
+          "genre_thriller"
+        ]
+      }
+    ],
+    "tfidf_genres_only_top5": [
+      {
+        "movieId": 60684,
+        "display_title": "Watchmen (2009)",
+        "genres": [
+          "Action",
+          "Drama",
+          "Mystery",
+          "Sci-Fi",
+          "Thriller",
+          "IMAX"
+        ],
+        "cosine_similarity": 0.9371
+      },
+      {
+        "movieId": 87306,
+        "display_title": "Super 8 (2011)",
+        "genres": [
+          "Mystery",
+          "Sci-Fi",
+          "Thriller",
+          "IMAX"
+        ],
+        "cosine_similarity": 0.8637
+      },
+      {
+        "movieId": 108945,
+        "display_title": "RoboCop (2014)",
+        "genres": [
+          "Action",
+          "Crime",
+          "Sci-Fi",
+          "IMAX"
+        ],
+        "cosine_similarity": 0.8267
+      },
+      {
+        "movieId": 86644,
+        "display_title": "Fast Five (Fast and the Furious 5, The) (2011)",
+        "genres": [
+          "Action",
+          "Crime",
+          "Drama",
+          "Thriller",
+          "IMAX"
+        ],
+        "cosine_similarity": 0.8217
+      },
+      {
+        "movieId": 198,
+        "display_title": "Strange Days (1995)",
+        "genres": [
+          "Action",
+          "Crime",
+          "Drama",
+          "Mystery",
+          "Sci-Fi",
+          "Thriller"
+        ],
+        "cosine_similarity": 0.8168
+      }
+    ]
+  },
+  {
+    "query_movieId": 858,
+    "query_title": "The Godfather (1972)",
+    "query_genres": [
+      "Crime",
+      "Drama"
+    ],
+    "tfidf_weighted_top5": [
+      {
+        "movieId": 1221,
+        "display_title": "The Godfather: Part II (1974)",
+        "genres": [
+          "Crime",
+          "Drama"
+        ],
+        "cosine_similarity": 0.8058,
+        "shared_terms": [
+          "godfather",
+          "genre_crime",
+          "decade_1970s",
+          "genre_drama"
+        ]
+      },
+      {
+        "movieId": 3735,
+        "display_title": "Serpico (1973)",
+        "genres": [
+          "Crime",
+          "Drama"
+        ],
+        "cosine_similarity": 0.6335,
+        "shared_terms": [
+          "genre_crime",
+          "decade_1970s",
+          "genre_drama"
+        ]
+      },
+      {
+        "movieId": 2023,
+        "display_title": "The Godfather: Part III (1990)",
+        "genres": [
+          "Crime",
+          "Drama",
+          "Mystery",
+          "Thriller"
+        ],
+        "cosine_similarity": 0.6202,
+        "shared_terms": [
+          "godfather",
+          "genre_crime",
+          "genre_drama",
+          "the"
+        ]
+      },
+      {
+        "movieId": 5590,
+        "display_title": "The Mack (1973)",
+        "genres": [
+          "Crime"
+        ],
+        "cosine_similarity": 0.6057,
+        "shared_terms": [
+          "genre_crime",
+          "decade_1970s",
+          "the"
+        ]
+      },
+      {
+        "movieId": 1234,
+        "display_title": "The Sting (1973)",
+        "genres": [
+          "Comedy",
+          "Crime"
+        ],
+        "cosine_similarity": 0.5466,
+        "shared_terms": [
+          "genre_crime",
+          "decade_1970s",
+          "the"
+        ]
+      }
+    ],
+    "tfidf_genres_only_top5": [
+      {
+        "movieId": 8158,
+        "display_title": "Rush (1991)",
+        "genres": [
+          "Crime",
+          "Drama"
+        ],
+        "cosine_similarity": 1.0
+      },
+      {
+        "movieId": 8495,
+        "display_title": "Animal Factory (2000)",
+        "genres": [
+          "Crime",
+          "Drama"
+        ],
+        "cosine_similarity": 1.0
+      },
+      {
+        "movieId": 8042,
+        "display_title": "Mean Streets (1973)",
+        "genres": [
+          "Crime",
+          "Drama"
+        ],
+        "cosine_similarity": 1.0
+      },
+      {
+        "movieId": 8656,
+        "display_title": "Short Film About Killing, A (Kr\u00f3tki film o zabijaniu) (1988)",
+        "genres": [
+          "Crime",
+          "Drama"
+        ],
+        "cosine_similarity": 1.0
+      },
+      {
+        "movieId": 8645,
+        "display_title": "Maria Full of Grace (Maria, Llena eres de gracia) (2004)",
+        "genres": [
+          "Crime",
+          "Drama"
+        ],
+        "cosine_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "query_movieId": 58559,
+    "query_title": "The Dark Knight (2008)",
+    "query_genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "IMAX"
+    ],
+    "tfidf_weighted_top5": [
+      {
+        "movieId": 91529,
+        "display_title": "The Dark Knight Rises (2012)",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Crime",
+          "IMAX"
+        ],
+        "cosine_similarity": 0.7969,
+        "shared_terms": [
+          "genre_imax",
+          "knight",
+          "dark",
+          "genre_crime"
+        ]
+      },
+      {
+        "movieId": 33794,
+        "display_title": "Batman Begins (2005)",
+        "genres": [
+          "Action",
+          "Crime",
+          "IMAX"
+        ],
+        "cosine_similarity": 0.52,
+        "shared_terms": [
+          "genre_imax",
+          "genre_crime",
+          "genre_action",
+          "decade_2000s"
+        ]
+      },
+      {
+        "movieId": 6185,
+        "display_title": "Dark Blue (2003)",
+        "genres": [
+          "Action",
+          "Crime",
+          "Drama",
+          "Thriller"
+        ],
+        "cosine_similarity": 0.5168,
+        "shared_terms": [
+          "dark",
+          "genre_crime",
+          "genre_action",
+          "genre_drama"
+        ]
+      },
+      {
+        "movieId": 108945,
+        "display_title": "RoboCop (2014)",
+        "genres": [
+          "Action",
+          "Crime",
+          "Sci-Fi",
+          "IMAX"
+        ],
+        "cosine_similarity": 0.5141,
+        "shared_terms": [
+          "genre_imax",
+          "genre_crime",
+          "genre_action"
+        ]
+      },
+      {
+        "movieId": 72998,
+        "display_title": "Avatar (2009)",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Sci-Fi",
+          "IMAX"
+        ],
+        "cosine_similarity": 0.5115,
+        "shared_terms": [
+          "genre_imax",
+          "genre_action",
+          "decade_2000s"
+        ]
+      }
+    ],
+    "tfidf_genres_only_top5": [
+      {
+        "movieId": 109850,
+        "display_title": "Need for Speed (2014)",
+        "genres": [
+          "Action",
+          "Crime",
+          "Drama",
+          "IMAX"
+        ],
+        "cosine_similarity": 1.0
+      },
+      {
+        "movieId": 33794,
+        "display_title": "Batman Begins (2005)",
+        "genres": [
+          "Action",
+          "Crime",
+          "IMAX"
+        ],
+        "cosine_similarity": 0.9641
+      },
+      {
+        "movieId": 86644,
+        "display_title": "Fast Five (Fast and the Furious 5, The) (2011)",
+        "genres": [
+          "Action",
+          "Crime",
+          "Drama",
+          "Thriller",
+          "IMAX"
+        ],
+        "cosine_similarity": 0.9322
+      },
+      {
+        "movieId": 100498,
+        "display_title": "A Good Day to Die Hard (2013)",
+        "genres": [
+          "Action",
+          "Crime",
+          "Thriller",
+          "IMAX"
+        ],
+        "cosine_similarity": 0.8943
+      },
+      {
+        "movieId": 102716,
+        "display_title": "Fast & Furious 6 (Fast and the Furious 6, The) (2013)",
+        "genres": [
+          "Action",
+          "Crime",
+          "Thriller",
+          "IMAX"
+        ],
+        "cosine_similarity": 0.8943
+      }
+    ]
+  },
+  {
+    "query_movieId": 5618,
+    "query_title": "Spirited Away (Sen to Chihiro no kamikakushi) (2001)",
+    "query_genres": [
+      "Adventure",
+      "Animation",
+      "Fantasy"
+    ],
+    "tfidf_weighted_top5": [
+      {
+        "movieId": 4158,
+        "display_title": "Monkeybone (2001)",
+        "genres": [
+          "Animation",
+          "Comedy",
+          "Fantasy"
+        ],
+        "cosine_similarity": 0.4273,
+        "shared_terms": [
+          "genre_animation",
+          "genre_fantasy",
+          "decade_2000s"
+        ]
+      },
+      {
+        "movieId": 80834,
+        "display_title": "Sintel (2010)",
+        "genres": [
+          "Animation",
+          "Fantasy"
+        ],
+        "cosine_similarity": 0.4225,
+        "shared_terms": [
+          "genre_animation",
+          "genre_fantasy"
+        ]
+      },
+      {
+        "movieId": 64167,
+        "display_title": "Dinotopia (2002)",
+        "genres": [
+          "Adventure",
+          "Fantasy"
+        ],
+        "cosine_similarity": 0.4136,
+        "shared_terms": [
+          "genre_fantasy",
+          "genre_adventure",
+          "decade_2000s"
+        ]
+      },
+      {
+        "movieId": 2294,
+        "display_title": "Antz (1998)",
+        "genres": [
+          "Adventure",
+          "Animation",
+          "Children",
+          "Comedy",
+          "Fantasy"
+        ],
+        "cosine_similarity": 0.412,
+        "shared_terms": [
+          "genre_animation",
+          "genre_fantasy",
+          "genre_adventure"
+        ]
+      },
+      {
+        "movieId": 166461,
+        "display_title": "Moana (2016)",
+        "genres": [
+          "Adventure",
+          "Animation",
+          "Children",
+          "Comedy",
+          "Fantasy"
+        ],
+        "cosine_similarity": 0.4111,
+        "shared_terms": [
+          "genre_animation",
+          "genre_fantasy",
+          "genre_adventure"
+        ]
+      }
+    ],
+    "tfidf_genres_only_top5": [
+      {
+        "movieId": 102720,
+        "display_title": "Epic (2013)",
+        "genres": [
+          "Adventure",
+          "Animation",
+          "Fantasy"
+        ],
+        "cosine_similarity": 1.0
+      },
+      {
+        "movieId": 64249,
+        "display_title": "Shrek the Halls (2007)",
+        "genres": [
+          "Adventure",
+          "Animation",
+          "Comedy",
+          "Fantasy"
+        ],
+        "cosine_similarity": 0.9507
+      },
+      {
+        "movieId": 95519,
+        "display_title": "Dragon Ball Z: Bojack Unbound (Doragon b\u00f4ru Z 9: Ginga girigiri!! Butchigiri no sugoi yatsu) (1993)",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Animation",
+          "Fantasy"
+        ],
+        "cosine_similarity": 0.9132
+      },
+      {
+        "movieId": 6857,
+        "display_title": "Ninja Scroll (J\u00fbbei ninp\u00fbch\u00f4) (1995)",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Animation",
+          "Fantasy"
+        ],
+        "cosine_similarity": 0.9132
+      },
+      {
+        "movieId": 108795,
+        "display_title": "Wonder Woman (2009)",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Animation",
+          "Fantasy"
+        ],
+        "cosine_similarity": 0.9132
+      }
+    ]
+  },
+  {
+    "query_movieId": 296,
+    "query_title": "Pulp Fiction (1994)",
+    "query_genres": [
+      "Comedy",
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "tfidf_weighted_top5": [
+      {
+        "movieId": 1671,
+        "display_title": "Deceiver (1997)",
+        "genres": [
+          "Crime",
+          "Drama",
+          "Thriller"
+        ],
+        "cosine_similarity": 0.6341,
+        "shared_terms": [
+          "genre_crime",
+          "genre_thriller",
+          "genre_drama",
+          "decade_1990s"
+        ]
+      },
+      {
+        "movieId": 3056,
+        "display_title": "Oxygen (1999)",
+        "genres": [
+          "Crime",
+          "Drama",
+          "Thriller"
+        ],
+        "cosine_similarity": 0.6341,
+        "shared_terms": [
+          "genre_crime",
+          "genre_thriller",
+          "genre_drama",
+          "decade_1990s"
+        ]
+      },
+      {
+        "movieId": 149,
+        "display_title": "Amateur (1994)",
+        "genres": [
+          "Crime",
+          "Drama",
+          "Thriller"
+        ],
+        "cosine_similarity": 0.6341,
+        "shared_terms": [
+          "genre_crime",
+          "genre_thriller",
+          "genre_drama",
+          "decade_1990s"
+        ]
+      },
+      {
+        "movieId": 4011,
+        "display_title": "Snatch (2000)",
+        "genres": [
+          "Comedy",
+          "Crime",
+          "Thriller"
+        ],
+        "cosine_similarity": 0.5863,
+        "shared_terms": [
+          "genre_crime",
+          "genre_thriller",
+          "genre_comedy"
+        ]
+      },
+      {
+        "movieId": 6337,
+        "display_title": "Owning Mahowny (2003)",
+        "genres": [
+          "Crime",
+          "Drama",
+          "Thriller"
+        ],
+        "cosine_similarity": 0.5775,
+        "shared_terms": [
+          "genre_crime",
+          "genre_thriller",
+          "genre_drama"
+        ]
+      }
+    ],
+    "tfidf_genres_only_top5": [
+      {
+        "movieId": 6003,
+        "display_title": "Confessions of a Dangerous Mind (2002)",
+        "genres": [
+          "Comedy",
+          "Crime",
+          "Drama",
+          "Thriller"
+        ],
+        "cosine_similarity": 1.0
+      },
+      {
+        "movieId": 3266,
+        "display_title": "Man Bites Dog (C'est arriv\u00e9 pr\u00e8s de chez vous) (1992)",
+        "genres": [
+          "Comedy",
+          "Crime",
+          "Drama",
+          "Thriller"
+        ],
+        "cosine_similarity": 1.0
+      },
+      {
+        "movieId": 57669,
+        "display_title": "In Bruges (2008)",
+        "genres": [
+          "Comedy",
+          "Crime",
+          "Drama",
+          "Thriller"
+        ],
+        "cosine_similarity": 1.0
+      },
+      {
+        "movieId": 1034,
+        "display_title": "Freeway (1996)",
+        "genres": [
+          "Comedy",
+          "Crime",
+          "Drama",
+          "Thriller"
+        ],
+        "cosine_similarity": 1.0
+      },
+      {
+        "movieId": 6705,
+        "display_title": "Party Monster (2003)",
+        "genres": [
+          "Comedy",
+          "Crime",
+          "Drama",
+          "Thriller"
+        ],
+        "cosine_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "query_movieId": 318,
+    "query_title": "The Shawshank Redemption (1994)",
+    "query_genres": [
+      "Crime",
+      "Drama"
+    ],
+    "tfidf_weighted_top5": [
+      {
+        "movieId": 93838,
+        "display_title": "The Raid: Redemption (2011)",
+        "genres": [
+          "Action",
+          "Crime"
+        ],
+        "cosine_similarity": 0.6682,
+        "shared_terms": [
+          "redemption",
+          "genre_crime",
+          "the"
+        ]
+      },
+      {
+        "movieId": 81520,
+        "display_title": "Undisputed III: Redemption (2010)",
+        "genres": [
+          "Action",
+          "Crime",
+          "Drama"
+        ],
+        "cosine_similarity": 0.627,
+        "shared_terms": [
+          "redemption",
+          "genre_crime",
+          "genre_drama"
+        ]
+      },
+      {
+        "movieId": 6860,
+        "display_title": "Mobsters (1991)",
+        "genres": [
+          "Crime",
+          "Drama"
+        ],
+        "cosine_similarity": 0.595,
+        "shared_terms": [
+          "genre_crime",
+          "genre_drama",
+          "decade_1990s"
+        ]
+      },
+      {
+        "movieId": 3783,
+        "display_title": "Croupier (1998)",
+        "genres": [
+          "Crime",
+          "Drama"
+        ],
+        "cosine_similarity": 0.595,
+        "shared_terms": [
+          "genre_crime",
+          "genre_drama",
+          "decade_1990s"
+        ]
+      },
+      {
+        "movieId": 103366,
+        "display_title": "Redemption (Hummingbird) (2013)",
+        "genres": [
+          "Action",
+          "Crime",
+          "Thriller"
+        ],
+        "cosine_similarity": 0.5939,
+        "shared_terms": [
+          "redemption",
+          "genre_crime"
+        ]
+      }
+    ],
+    "tfidf_genres_only_top5": [
+      {
+        "movieId": 8158,
+        "display_title": "Rush (1991)",
+        "genres": [
+          "Crime",
+          "Drama"
+        ],
+        "cosine_similarity": 1.0
+      },
+      {
+        "movieId": 8495,
+        "display_title": "Animal Factory (2000)",
+        "genres": [
+          "Crime",
+          "Drama"
+        ],
+        "cosine_similarity": 1.0
+      },
+      {
+        "movieId": 8042,
+        "display_title": "Mean Streets (1973)",
+        "genres": [
+          "Crime",
+          "Drama"
+        ],
+        "cosine_similarity": 1.0
+      },
+      {
+        "movieId": 8656,
+        "display_title": "Short Film About Killing, A (Kr\u00f3tki film o zabijaniu) (1988)",
+        "genres": [
+          "Crime",
+          "Drama"
+        ],
+        "cosine_similarity": 1.0
+      },
+      {
+        "movieId": 8645,
+        "display_title": "Maria Full of Grace (Maria, Llena eres de gracia) (2004)",
+        "genres": [
+          "Crime",
+          "Drama"
+        ],
+        "cosine_similarity": 1.0
+      }
+    ]
+  }
+]

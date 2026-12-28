@@ -1,0 +1,58 @@
+{
+  "run_id": "20261223_201437_19f1f1",
+  "batch_id": "20261223T201429658171Z",
+  "timestamp_utc": "2026-12-23T20:14:37.407867+00:00",
+  "experiment_name": "cinematch_v2_benchmark",
+  "model_name": "validation_tfidf",
+  "dataset_name": "ratings_small.csv",
+  "dataset_fingerprint": "821795331fd974bbe7a8416f2a7eec2b548a485dedb47a073580b0a9a8a0a8d2",
+  "git_commit": "3a65c85",
+  "seed": 42,
+  "duration_sec": 0.7333,
+  "params": {
+    "features": "plot",
+    "genre_weight": 2,
+    "vocab": 10000,
+    "ngram": 1,
+    "split": "validation",
+    "versions": {
+      "movielens_movies": "5a5f32dd9bb3797b8e728a1b98958789d2b13f294a69fdfbc5727f8a9611aa07",
+      "tmdb_credits": "b968359c8e77aebcb7329608378b3b11cc1834726e157aae934bc89f291458ec",
+      "tmdb_metadata": "37ec322786b136a24604564e55160be75f8937546f11cb1a990076971fa895fd",
+      "tmdb_keywords": "428ef94a80255986ad71fd347855702e772ee776841f1e8923a618aa2d87a668",
+      "links_small": "772cb400f68f03cc61b112a544601d25571b168788dab7dc96f462d93059c49f",
+      "links_full": "bd8562d4b10d04d080e16caaf8027cd07e47b5da6920128d39e31cd1dd8ffc5e",
+      "ratings_small": "821795331fd974bbe7a8416f2a7eec2b548a485dedb47a073580b0a9a8a0a8d2"
+    },
+    "ratios": {
+      "train": 0.7,
+      "val": 0.15,
+      "test": 0.15
+    },
+    "threshold": 4.0
+  },
+  "metrics": {
+    "precision@5": 0.00681115,
+    "recall@5": 0.00622814,
+    "ndcg@5": 0.00732571,
+    "hit_rate@5": 0.03405573,
+    "mrr@5": 0.01367389,
+    "precision@10": 0.00665635,
+    "recall@10": 0.0103214,
+    "ndcg@10": 0.00931572,
+    "hit_rate@10": 0.06346749,
+    "mrr@10": 0.01769067,
+    "intra_list_diversity@10": 0.60109462,
+    "catalog_coverage@10": 0.165328,
+    "latency_mean_ms": 0.6573,
+    "latency_p95_ms": 0.9726,
+    "fit_time_sec": 0.73333,
+    "matrix_memory_mb": 2.2229,
+    "ranking_users": 646,
+    "candidates_before_exclusions": 5976
+  },
+  "artifacts": [
+    "reports/model_comparison/ratings_tuning.csv"
+  ],
+  "notes": "Warm-item ranking"
+}

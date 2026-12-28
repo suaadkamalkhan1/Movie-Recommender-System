@@ -1,0 +1,48 @@
+{
+  "run_id": "20261223_201510_262fff",
+  "batch_id": "20261223T201429658171Z",
+  "timestamp_utc": "2026-12-23T20:15:10.010846+00:00",
+  "experiment_name": "cinematch_v2_benchmark",
+  "model_name": "ablation_title_only",
+  "dataset_name": "movies.csv",
+  "dataset_fingerprint": "5a5f32dd9bb3797b8e728a1b98958789d2b13f294a69fdfbc5727f8a9611aa07",
+  "git_commit": "3a65c85",
+  "seed": 42,
+  "duration_sec": 0.095,
+  "params": {
+    "max_features": 10000,
+    "min_df": 1,
+    "max_df": 0.9,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "sublinear_tf": true,
+    "stop_words": null,
+    "vocab_size": 10000,
+    "nnz": 39325
+  },
+  "metrics": {
+    "franchise_precision@5": 0.6349,
+    "franchise_precision@10": 0.4041,
+    "franchise_recall@5": 0.7279,
+    "franchise_recall@10": 0.8503,
+    "franchise_ndcg@5": 0.8328,
+    "franchise_ndcg@10": 0.85,
+    "franchise_hit_rate@5": 0.9709,
+    "franchise_hit_rate@10": 0.9942,
+    "franchise_mrr@10": 0.8953,
+    "genre_jaccard_align@10": 0.2279,
+    "decade_align@10": 0.2318,
+    "catalog_coverage@10": 0.2795,
+    "intra_list_diversity@10": 0.7909,
+    "latency_mean_ms": 1.088,
+    "latency_p95_ms": 1.362,
+    "fit_time_sec": 0.095,
+    "matrix_memory_mb": 0.3372
+  },
+  "artifacts": [
+    "reports/presentation_assets/feature_selection_comparison.csv"
+  ],
+  "notes": "Validation proxy"
+}

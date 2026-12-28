@@ -1,0 +1,41 @@
+{
+  "run_id": "20261223_201546_1a62a0",
+  "batch_id": "20261223T201429658171Z",
+  "timestamp_utc": "2026-12-23T20:15:46.337950+00:00",
+  "experiment_name": "cinematch_v2_benchmark",
+  "model_name": "credits_tfidf_cosine_weighted_cast_director_crew",
+  "dataset_name": "credits.csv (45,432 TMDB)",
+  "dataset_fingerprint": "b968359c8e77aebcb7329608378b3b11cc1834726e157aae934bc89f291458ec",
+  "git_commit": "3a65c85",
+  "seed": 42,
+  "duration_sec": 1.0114,
+  "params": {
+    "max_features": 25000,
+    "min_df": 2,
+    "max_df": 0.85,
+    "ngram_range": [
+      1,
+      1
+    ],
+    "sublinear_tf": true,
+    "stop_words": null,
+    "vocab_size": 25000,
+    "nnz": 224046
+  },
+  "metrics": {
+    "dir_precision@10": 0.589,
+    "dir_recall@10": 0.7535,
+    "dir_hit_rate@10": 1.0,
+    "dir_ndcg@10": 0.8528,
+    "dir_mrr@10": 0.8864,
+    "catalog_coverage@10": 0.0595,
+    "latency_mean_ms": 4.32,
+    "latency_p95_ms": 4.768,
+    "fit_time_sec": 1.0114,
+    "matrix_memory_mb": 1.8826
+  },
+  "artifacts": [
+    "artifacts/models/credits_tfidf_full.joblib"
+  ],
+  "notes": "Includes director tokens (direct collaboration index)"
+}

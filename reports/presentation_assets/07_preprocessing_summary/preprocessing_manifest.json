@@ -1,0 +1,28 @@
+{
+  "mode": "full_kaggle",
+  "files_written": [
+    "movies_processed.parquet",
+    "credits_processed.parquet",
+    "tmdb_metadata_processed.parquet",
+    "catalog.parquet",
+    "ratings.parquet"
+  ],
+  "sha256": {
+    "movielens_movies": "5a5f32dd9bb3797b8e728a1b98958789d2b13f294a69fdfbc5727f8a9611aa07",
+    "tmdb_credits": "b968359c8e77aebcb7329608378b3b11cc1834726e157aae934bc89f291458ec",
+    "tmdb_metadata": "37ec322786b136a24604564e55160be75f8937546f11cb1a990076971fa895fd",
+    "tmdb_keywords": "428ef94a80255986ad71fd347855702e772ee776841f1e8923a618aa2d87a668",
+    "links_small": "772cb400f68f03cc61b112a544601d25571b168788dab7dc96f462d93059c49f",
+    "links_full": "bd8562d4b10d04d080e16caaf8027cd07e47b5da6920128d39e31cd1dd8ffc5e",
+    "ratings_small": "821795331fd974bbe7a8416f2a7eec2b548a485dedb47a073580b0a9a8a0a8d2"
+  },
+  "movies_rows": 9742,
+  "credits_rows": 45432,
+  "tmdb_metadata_rows": 45433,
+  "linked_movies": 9525,
+  "ratings_rows": 97243,
+  "rating_users": 671,
+  "rated_movies": 7063,
+  "ratings_source": "ratings_small.csv",
+  "cleaning_summary_path": "cleaning_summary.csv"
+}

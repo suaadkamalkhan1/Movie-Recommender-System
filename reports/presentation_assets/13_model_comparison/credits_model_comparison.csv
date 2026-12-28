@@ -1,0 +1,4 @@
+model_name,track,feature_representation,evaluation_note,dir_precision@10,dir_recall@10,dir_hit_rate@10,dir_ndcg@10,dir_mrr@10,catalog_coverage@10,latency_mean_ms,latency_p95_ms,fit_time_sec,matrix_memory_mb,artifact_size_mb
+Credits TF-IDF (Cast Only -> Director Eval),"TMDB credits.csv (45,432 movies)",cast_only,STRICT cross-field: director NOT in input vector,0.0607,0.0828,0.31,0.1045,0.1904,0.0545,3.795,4.519,0.422,1.3413,1.4706
+Credits BoW (Cast+Director+Crew),"TMDB credits.csv (45,432 movies)",weighted_cast_director_crew,Includes director tokens (direct collaboration index),0.648,0.7953,1.0,0.9208,0.9305,0.0593,4.585,5.545,0.9911,1.8826,1.3054
+Credits TF-IDF (Cast+Director+Crew),"TMDB credits.csv (45,432 movies)",weighted_cast_director_crew,Includes director tokens (direct collaboration index),0.589,0.7535,1.0,0.8528,0.8864,0.0595,4.32,4.768,1.0114,1.8826,1.8998
